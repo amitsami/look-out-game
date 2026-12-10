@@ -1,5 +1,7 @@
 # Look Out
 
+[Play the game](https://look-out-ldnyww.freebuff.site/play) — no download, no account.
+
 A hand-drawn, monochrome site for a small indie game: a framed title screen
 with a stacked wordmark whose O's look up, a doodle crowd and a falling piano,
 plus a playable browser mini-game, a tutorial, a character gallery with
