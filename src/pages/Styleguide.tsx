@@ -95,7 +95,7 @@ export function Styleguide() {
   const tints: Tint[] = ['paper', 'ink', 'smudge', 'butter']
   return (
     <Container>
-      <PageHeader title="Style guide" intro="The tokens and components Look Out Below is built from, rendered by the real components. Hover, focus and pressed states are pinned with data-force." />
+      <PageHeader title="Style guide" intro="The tokens and components Look Out is built from, rendered by the real components. Hover, focus and pressed states are pinned with data-force." />
       <nav aria-label="Style guide sections" className="mb-10 flex flex-wrap gap-2">
         {['colours', 'type', 'spacing', 'radii', 'shadows', 'motion', 'buttons', 'controls', 'fields', 'doodles', 'cards', 'feedback', 'overlays'].map((s) => (
           <a key={s} href={`#${s}`} className="round inline-flex h-10 items-center rounded-full border-2 border-ink bg-card px-4 text-[0.875rem] font-extrabold capitalize hover:bg-paper-2">
@@ -125,7 +125,7 @@ export function Styleguide() {
                 <p className="font-extrabold">{name}</p>
                 <Label>{spec}</Label>
               </div>
-              <p className={cx(cls, 'min-w-0 truncate')}>Look out below</p>
+              <p className={cx(cls, 'min-w-0 truncate')}>Look out for the piano</p>
             </div>
           ))}
         </div>

@@ -1,4 +1,4 @@
-# Look Out Below
+# Look Out
 
 A hand-drawn, monochrome site for a small indie game: a framed title screen
 with a stacked wordmark whose O's look up, a doodle crowd and a falling piano,
@@ -42,7 +42,7 @@ bun run build      # dist/client (assets) + dist/indie_game/index.js (Worker)
   800 × 480 world. Tune `SPECS` (size, warning time, points, when each object
   starts appearing) and the spawn curve in `step()`.
 - `src/lib/scores.ts` keeps the best score, the last ten runs and the selected
-  character in `localStorage` (`look-out-below:v1`). Characters unlock at the
+  character in `localStorage` (`look-out:v1`). Characters unlock at the
   `unlockAt` best score set in `content.ts`.
 - `src/worker/index.ts` is the Cloudflare Worker. `POST /api/press-request`
   validates the press form and returns a reference; connect it to your inbox

@@ -42,16 +42,13 @@ export function Wordmark({ className, as: As = 'h1', follow = true }: { classNam
     }
   }, [follow])
   return (
-    <As ref={ref as never} role={As === 'div' ? 'img' : undefined} aria-label="Look Out Below" className={cx('font-display leading-[0.8] font-black tracking-[-0.005em] text-ink select-none', className)}>
+    <As ref={ref as never} role={As === 'div' ? 'img' : undefined} aria-label="Look Out" className={cx('font-display leading-[0.8] font-black tracking-[-0.005em] text-ink select-none', className)}>
       <span aria-hidden="true" className="block">
         L<Eye />
         <Eye />K
       </span>
       <span aria-hidden="true" className="block">
         OUT
-      </span>
-      <span aria-hidden="true" className="block">
-        BELOW
       </span>
     </As>
   )
@@ -67,7 +64,7 @@ export function Logo({ className }: { className?: string }) {
         <circle cx="9" cy="6.5" r="2.8" fill="currentColor" />
         <circle cx="23" cy="6.5" r="2.8" fill="currentColor" />
       </svg>
-      <span className="font-display text-[1.375rem] leading-none font-black">Look Out Below</span>
+      <span className="font-display text-[1.375rem] leading-none font-black">Look Out</span>
     </span>
   )
 }

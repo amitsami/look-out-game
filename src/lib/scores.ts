@@ -4,7 +4,21 @@ import { characters, type Character } from '../content'
 import { read, subscribe, write } from './storage'
 
 // Everything the game remembers, all in this browser's localStorage.
-const KEY = 'look-out-below:v1'
+const KEY = 'look-out:v1'
+// Runs saved under the old game name move to the new key once.
+const LEGACY_KEY = 'look-out-below:v1'
+
+try {
+  if (window.localStorage.getItem(KEY) == null) {
+    const old = window.localStorage.getItem(LEGACY_KEY)
+    if (old != null) {
+      window.localStorage.setItem(KEY, old)
+      window.localStorage.removeItem(LEGACY_KEY)
+    }
+  }
+} catch {
+  /* storage unavailable: nothing to move */
+}
 
 export type Run = { score: number; at: string; character: string; dodged: number; caught: number }
 export type Save = { best: number; runs: Run[]; character: string; plays: number }

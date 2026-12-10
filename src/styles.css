@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 
 /*
-  Design tokens for Look Out Below. A sketchbook palette: warm paper, one
+  Design tokens for Look Out. A sketchbook palette: warm paper, one
   ink, a few graphite greys and a single butter-yellow accent (used for fills
   only, never for text). Everything rounded is a squircle; true circles and
   pills opt out with `.round`.

@@ -14,12 +14,11 @@ export const IMAGES = {
 } as const
 
 export const brand = {
-  name: 'Look Out Below',
-  studio: 'Small Umbrella Games',
+  name: 'Look Out',
   tagline: 'You are very small, fairly quick, and standing directly underneath a clumsy sky.',
   short: 'A tiny hand-drawn game about dodging whatever falls next.',
   releaseLine: 'Out next spring on desktop and in your browser',
-  footerCredit: 'Drawn by hand at Small Umbrella Games',
+  footerCredit: 'Made by Amit Hasan Sami',
   footerFont: 'The title font is Londrina Solid',
 }
 
@@ -206,7 +205,7 @@ export type DevlogPost = {
 
 export const devlog: { title: string; intro: string; all: string; empty: string; back: string; readMore: string; posts: DevlogPost[] } = {
   title: 'Devlog',
-  intro: 'Notes from a very small studio making a very small game about very large falling things.',
+  intro: 'Notes from one person making a very small game about very large falling things.',
   all: 'All posts',
   empty: 'No posts with that tag yet.',
   back: 'All posts',
@@ -220,7 +219,7 @@ export const devlog: { title: string; intro: string; all: string; empty: string;
       image: 'devlogDuck',
       excerpt: 'Our first playtest had no warning at all. Nine out of ten players called it unfair. The tenth was my mum.',
       body: [
-        { p: 'The very first build of Look Out Below dropped objects straight onto the street. You could see them coming if you watched the top of the screen, but nobody watches the top of the screen. Players watch their feet.' },
+        { p: 'The very first build of Look Out dropped objects straight onto the street. You could see them coming if you watched the top of the screen, but nobody watches the top of the screen. Players watch their feet.' },
         { h: 'Shadows are the warning' },
         { p: 'So the warning moved to where people were already looking. Every object now casts a grey oval on the ground a little under a second before it lands. The oval grows as the object falls, so the size tells you two things at once: how big it is and how soon it arrives.' },
         { list: ['Teacups get a small, quick shadow.', 'Pianos get a huge, slow one that you can walk out of if you go sideways.', 'Anvils cheat: their shadow appears late and grows fast.'] },
@@ -235,7 +234,7 @@ export const devlog: { title: string; intro: string; all: string; empty: string;
       image: 'devlogSketchbook',
       excerpt: 'Every character starts as a circle and a bean. The trick is the hats.',
       body: [
-        { p: 'Characters in Look Out Below are about twenty pixels tall on a laptop. At that size a face is a waste of ink, so the personality lives in silhouettes: a hat, a bag, a ladder, a lean.' },
+        { p: 'Characters in Look Out are about twenty pixels tall on a laptop. At that size a face is a waste of ink, so the personality lives in silhouettes: a hat, a bag, a ladder, a lean.' },
         { h: 'The boil' },
         { p: 'Line art redraws itself three times a second with a slightly different wobble. Animators call this boiling. It makes a still crowd feel alive without anyone moving. If your system asks for reduced motion, the boil switches off and the lines hold still.' },
         { p: 'We kept the palette to paper, ink and two greys, plus one yellow person in every crowd. Find them.' },
@@ -273,10 +272,10 @@ export const devlog: { title: string; intro: string; all: string; empty: string;
 
 export const press = {
   title: 'Press kit',
-  intro: 'Everything you need to write about Look Out Below. Use any of it, no need to ask.',
+  intro: 'Everything you need to write about Look Out. Use any of it, no need to ask.',
   factsTitle: 'Fact sheet',
   facts: [
-    { k: 'Developer', v: 'Small Umbrella Games' },
+    { k: 'Developer', v: 'Amit Hasan Sami' },
     { k: 'Based in', v: 'A flat with a very low ceiling' },
     { k: 'Release', v: 'Next spring' },
     { k: 'Platforms', v: 'Windows, macOS, browser' },
@@ -285,7 +284,7 @@ export const press = {
   ],
   descriptionTitle: 'Description',
   description: [
-    'Look Out Below is a small, hand-drawn game about standing in a town square while the sky drops things on you. Teacups, flower pots, anvils, the occasional piano. Every object casts a shadow before it lands; your job is to not be inside it.',
+    'Look Out is a small, hand-drawn game about standing in a town square while the sky drops things on you. Teacups, flower pots, anvils, the occasional piano. Every object casts a shadow before it lands; your job is to not be inside it.',
     'Runs last a minute or two. Scores climb, the sky gets clumsier, and forty tiny people with strong opinions slowly come out of the crowd to join you.',
   ],
   featuresTitle: 'Features',

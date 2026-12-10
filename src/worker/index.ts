@@ -30,7 +30,7 @@ app.post('/api/press-request', async (c) => {
   if (outlet.trim().length < 2) fields.outlet = 'Where will you cover the game?'
   if (!OUTLETS.includes(kind as (typeof OUTLETS)[number])) fields.kind = 'Pick what you do.'
   if (Object.keys(fields).length) return c.json({ error: 'Check the highlighted fields.', fields }, 400)
-  const ref = 'LOB-' + crypto.randomUUID().replace(/-/g, '').slice(0, 6).toUpperCase()
+  const ref = 'LO-' + crypto.randomUUID().replace(/-/g, '').slice(0, 6).toUpperCase()
   return c.json({ ok: true, ref })
 })
 
